@@ -1,0 +1,7 @@
+2026-11-03T00:51:24.415Z DEBUG 1 --- [parallel-4] c.e.g.web.rest.AuthenticateController    : Enter: authorize() with argument[s] = [Mono.doOnNext ⇢ at org.springframework.web.reactive.result.method.annotation.AbstractMessageReaderArgumentResolver.readBody(AbstractMessageReaderArgumentResolver.java:209)] 
+2026-11-03T00:51:24.418Z DEBUG 1 --- [parallel-4] c.e.g.web.rest.AuthenticateController    : Exit: authorize() with result = Mono.map ⇢ at com.ecommerce.gateway.web.rest.AuthenticateController.authorize(AuthenticateController.java:64) 
+2026-11-03T00:51:24.469Z  WARN 1 --- [parallel-4] jakarta.persistence.spi                  : jakarta.persistence.spi::No valid providers found. 
+2026-11-03T00:51:24.527Z DEBUG 1 --- [reactor-tcp-nio-5] c.e.g.security.DomainUserDetailsService  : Authenticating admin 
+2026-11-03T00:51:47.647Z DEBUG 1 --- [parallel-2] c.e.g.web.rest.AuthenticateController    : Enter: authorize() with argument[s] = [Mono.doOnNext ⇢ at org.springframework.web.reactive.result.method.annotation.AbstractMessageReaderArgumentResolver.readBody(AbstractMessageReaderArgumentResolver.java:209)] 
+2026-11-03T00:51:47.648Z DEBUG 1 --- [parallel-2] c.e.g.web.rest.AuthenticateController    : Exit: authorize() with result = Mono.map ⇢ at com.ecommerce.gateway.web.rest.AuthenticateController.authorize(AuthenticateController.java:64) 
+2026-11-03T00:51:47.662Z DEBUG 1 --- [reactor-tcp-nio-5] c.e.g.security.DomainUserDetailsService  : Authenticating admin 

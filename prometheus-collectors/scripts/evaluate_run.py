@@ -139,11 +139,11 @@ def main():
         )
         sys.exit(1)
 
-
+    exp_name = "FinalExp001"
     mode = "reactive"
-    inject_str = "2026-10-31 10:15:00"
+    inject_str = "2026-11-01 10:15:00"
     duration_sec = 120
-    jtl_file = "results.csv"
+    jtl_file = "/final-output/evaluations/final-output/Reactive-FinalExp001-20261101-125329.csv"
 
     # Convert injection time
     t_inject_dt = datetime.strptime(inject_str, "%Y-%m-%d %H:%M:%S")

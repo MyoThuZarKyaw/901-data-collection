@@ -133,9 +133,9 @@ def main():
 
     exp_name = "FinalExp001"
     mode = "proactive"
-    inject_str = "2026-11-01 13:54:41"
+    inject_str = "2026-11-01 17:53:27"
     duration_sec = 120
-    jtl_file = "./final-output/Proactive-FinalExp001-20261101-135001.csv"
+    jtl_file = "./final-output/Proactive-FinalExp001-20261101-174926.csv"
 
     # exp_name = "FinalExp001"
     # mode = "proactive"
